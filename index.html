@@ -1,279 +1,392 @@
 <!DOCTYPE html>
-<!-- upto 2 directory depth-->
-<html lang="en-US">
-  <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Personal Website</title>
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin"/>
-    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;700;800&amp;display=swap"/>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;700;800&amp;display=swap" media="print" onload="this.media='all'"/>
-    <noscript>
-      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;700;800&amp;display=swap"/>
-    </noscript>
-    <link href="./css/font-awesome/css/all.min.css?ver=1.2.0" rel="stylesheet">
-    <link href="./css/bootstrap-icons/bootstrap-icons.css?ver=1.2.0" rel="stylesheet">
-    <link href="./css/bootstrap.min.css?ver=1.2.0" rel="stylesheet">
-    <link href="./css/aos.css?ver=1.2.0" rel="stylesheet">
-    <link href="./css/main.css?ver=1.2.0" rel="stylesheet">
-    <noscript>
-      <style type="text/css">
-        [data-aos] {
-            opacity: 1 !important;
-            transform: translate(0) scale(1) !important;
-        }
-      </style>
-    </noscript>
-  </head>
-  <body id="top">
-    <header class="bg-light">
-      <nav class="navbar navbar-expand-lg navbar-light bg-light" id="header-nav" role="navigation">
-        <div class="container"><a class="link-dark navbar-brand site-title mb-0"><strong>Yasham Mundada </strong></a>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
-          <div class="collapse navbar-collapse" id="navbarSupportedContent">
-            <ul class="navbar-nav ms-auto me-2">
-              <!--<li class="nav-item"><a class="nav-link" href="#">Home</a></li>  -->
-              <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
-              <li class="nav-item"><a class="nav-link" href="Yasham,Mundada_Resume.pdf">Resume</a></li>
-              <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
-              <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
-              <li class="nav-item"><a class="nav-link" href="#hobbies">Hobbies</a></li>
-            </ul><!--<a class="btn btn-primary" href="#contact">Get Started</a> -->
-          </div>
-        </div>
-      </nav>
-    </header>
-    <div class="page-content">
-      <div id="content">
-<header>
-  <div class="cover bg-light" id="about">
-    <div class="container px-2">
-      <div class="row">
-        <div class="col-lg-8">
-          <div class="mt-5 pt-lg-5">
-            <h1 class="intro-title marker" data-aos="fade-left" data-aos-delay="50"> Who am I?</h1>
-            <p class="lead fw-normal mt-3" data-aos="fade-up" data-aos-delay="100" align="justify"> 
-            A quiet powerhouse chasing a dream to turn unrealistic ideas to tangible sustainable marvels!! It was fun to come up with a snappy one-liner. Hail ChatGPT! although, I still had to steer the ship. My journey has been a curious blend of exploration and a desire to contribute to society in my unique way. From sports to art, music to traveling, cooking to the usual study – yes, I have dipped in them all. Master of none?........... 
-            <br> 
-            I got into engineering because it felt like it had endless possibilities. But, believe it or not, YouTube &#128514; was the place that really showed me the cool world of 3D printing/Additive Manufacturing (AM). I have worked on some projects that might not seem exciting to see, they're pretty "science-y", after all. But I have tried to make them look cool and interesting. Check out my projects! They show how I explored the world of AM, one printed layer at a time.
-          </div>
-        </div>
-        <div class="col-lg-4 p-3 pe-lg-0" data-aos="fade-left" data-aos-delay="100" style="margin-top: 20px;"><img class="pt-2 img-fluid" src="images/DP_1.jpg" alt="hello"/></div>
-      </div>
-    </div>
-  </div>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Yasham Amar Mundada — Materials & Additive Manufacturing Engineer specializing in Metal LPBF (Ti-6Al-4V, AlSi10Mg), Volumetric 3D Printing, and X-Ray CT Metrology." />
+  <title>Yasham Amar Mundada | Materials &amp; Additive Manufacturing Engineer</title>
 
+  <!-- Google Fonts: Space Grotesk, Inter, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
 
-  <div class="container">
-    <div class="row py-3 py-lg-5">
-      <div class="col-lg-6 col-md-7 px-2" data-aos="zoom-in" data-aos-delay="100">
-      <div class="h3 mb-2"><strong>About Me</strong>.</div>
-        <ul class="nav nav-tabs nav-fill" role="tablist">
-          <li class="nav-item" role="presentation"><a class="nav-link p-1 active" aria-current="page" href="#experience" data-bs-toggle="tab"><span class="badge bg-secondary me-1">1</span> Education</a></li>
-          <li class="nav-item" role="presentation"><a class="nav-link p-1" href="#flexibility" data-bs-toggle="tab"><span class="badge bg-secondary me-1">2</span> Work Experience</a></li>
-          <li class="nav-item" role="presentation"><a class="nav-link p-1" href="#results" data-bs-toggle="tab"><span class="badge bg-secondary me-1">3</span> Teaching Experience</a></li>
+  <link rel="stylesheet" href="./assets/css/styles.css" />
+</head>
+<body id="top">
+
+  <!-- ======================================================================
+       STICKY GLASSMORPHIC NAVIGATION
+       ====================================================================== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="nav-brand" aria-label="Yasham Amar Mundada Home">
+        <span class="brand-mark">YM</span>
+        <span>
+          Yasham Mundada
+          <span class="brand-sub">Materials &amp; Additive Mfg</span>
+        </span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links" id="nav-links">
+          <li><a class="nav-link" href="#experience">Experience</a></li>
+          <li><a class="nav-link" href="#projects">Projects</a></li>
+          <li><a class="nav-link" href="#skills">Skills</a></li>
+          <li><a class="nav-link" href="#publications">Publications</a></li>
+          <li><a class="nav-link" href="#education">Education</a></li>
+          <li><a class="nav-link" href="#hobbies">Hobbies</a></li>
         </ul>
-        <div class="tab-content border border-top-0 text-secondary p-3" id="myTabContent">
-          <div class="tab-pane fade show active" id="experience" role="tabpanel" aria-labelledby="home-tab">
-            <p>
-            <ul>
-              <li><strong> M.S Additive Manufacturing and Design</strong> (Aug'22-May'24)
-              <p>Pennsylvania State University, CGPA: 3.97/4.0</p>  
-              </li>
-              <li><strong>B.Tech (Honours) Materials Science and Engineering</strong> (July'17-May'21) 
-                <p>Indian Institute of Technology Gandhinagar, CPI: 8.54/10.0</p></li>
-            </ul>
-            </p>
-          </div>
-          <div class="tab-pane fade" id="flexibility" role="tabpanel" aria-labelledby="profile-tab">
-            <p>
-              <ul>
-              <li><strong>Research and Development Intern, EOS - America</strong> (Aug'24-Current)<br> 
-                <p>Contributed to $1.5 Million America Makes "Delta Qual" and "ACCELERATE" project that involved accelerated and improved quality assurance/quality control of laser powder bed fused parts with 50% reduced testing.</p>
-                <p>Utilized EOS in-situ monitoring situ that includes Optical Tomography, Melt Pool Monitoring, Vision camera with real-time feedback smart fusion module to come up with framework to qualify parts.</p>
-              </li>
-			  <li><strong>Materials Design Intern, QuesTek Innovation</strong> (June'23-Aug'23)<br> 
-                <p>Contributed to America Makes (AMM), NASA and Boston Metals (BM) client projects with a collaborative team of 7 members in span of 10 weeks.</p> AMM project involved Optimization of Wire Arc Additive Manufacturing thermal profiles using Pan Optimization software. NASA project involved fracture toughness evaluation of an advanced turbine blade coating designed for enhanced protection against environmental debris. BM project involved leveraging CALPHAD modeling and QuesTek's ICMD software to screen 6 best alloys from potential material database created for BM's proprietary iron extraction process</p>
-                <p>Contributed to AM material cost estimation for a successful $1.2 million ARPA-E funded project.</p>
-              </li>
-              <li><strong>Analyst, 159 Solutions Inc (IQVIA)</strong> (June'21-May'22)<br> 
-                <p>Performed Big Data Analytics for a paramaceutical drug company and proposed business solutions while working in a team of 5 members</p>
-                <p>Utilized computational tools such as Alteryx and Python for Analytics. Determining patient pool, target physicians, demographic study, referral pattern among practioners were few studies involved </p>
-              </li>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="btn btn-secondary btn-sm btn-resume-nav" href="./assets/Mundada_Yasham_Resume.pdf" target="_blank" rel="noopener noreferrer">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Resume
+        </a>
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Toggle Menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ====================================================================
+         HERO SECTION (Interactive LPBF Powder Bed Canvas + KPI Counters)
+         ==================================================================== -->
+    <section class="hero" aria-label="Introduction">
+      <canvas id="lpbf-canvas" aria-hidden="true"></canvas>
+      <div class="hero-vignette" aria-hidden="true"></div>
+
+      <div class="container hero-content">
+        <div class="hero-grid">
+          <div>
+            <div class="status-pill">
+              <span class="status-dot" aria-hidden="true"></span>
+              Associate Process Engineer • Boston, MA
+            </div>
+
+            <h1 class="hero-title">Yasham Amar Mundada</h1>
+
+            <p class="hero-tagline">
+              Materials &amp; Additive Manufacturing Engineer
+              <span class="sep">|</span>
+              Metal LPBF <span class="sep">•</span>
+              Volumetric 3D Printing <span class="sep">•</span>
+              X-Ray CT Metrology
             </p>
 
+            <p class="hero-summary">
+              A quiet powerhouse chasing a dream to turn ambitious ideas into tangible, sustainable marvels — okay, it was fun coming up with a snappy one-liner (hail ChatGPT!), though I still had to steer the ship. From sports and painting to music, cooking, and travel, my journey has been a curious blend of exploring everything I can.
+            </p>
+
+            <p class="hero-summary">
+              Believe it or not, YouTube was what first pulled me into the world of 3D printing. Today, I work across metal LPBF and volumetric 3D printing for dental and optical applications — exploring Additive Manufacturing one printed layer at a time.
+            </p>
+
+            <div class="hero-cta-row">
+              <a class="btn btn-primary" href="#projects">
+                View Projects
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </a>
+              <a class="btn btn-secondary" href="./assets/Mundada_Yasham_Resume.pdf" target="_blank" rel="noopener noreferrer" download="Mundada_Yasham_Resume.pdf">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                Download Resume
+              </a>
+
+              <div class="social-group">
+                <a class="icon-btn" href="https://www.linkedin.com/in/yasham-mundada" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile" title="LinkedIn">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z"/></svg>
+                </a>
+                <a class="icon-btn" href="https://scholar.google.com/citations?hl=en&amp;user=_Ow4yBkAAAAJ&amp;view_op=list_works&amp;sortby=pubdate" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar Profile" title="Google Scholar">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3L1 9l4 2.18v6L12 21l7-3.82v-6l2-1.09V17h2V9L12 3zm6.82 6L12 12.72 5.18 9 12 5.28 18.82 9zM17 15.99l-5 2.73-5-2.73v-3.72L12 15l5-2.73v3.72z"/></svg>
+                </a>
+                <a class="icon-btn" href="mailto:yasham30.mundada@gmail.com" aria-label="Send Email to Yasham Mundada" title="yasham30.mundada@gmail.com">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="22,6 12,13 2,6"/></svg>
+                </a>
+              </div>
+            </div>
           </div>
-          <div class="tab-pane fade" id="results" role="tabpanel" aria-labelledby="contact-tab">
-            <p> 
-              <ul class="navbar-nav ms-auto me-2">
-              <li> <strong> ME201: Introduction to Thermal Sciences (PSU) </strong> 
-                <p> Assisted instructor with course content review, grading and course planning for a class of 250-300 students for 2 semesters (Fall 23 and Spring 24)
-                </p>
-              </li>
-              <li> <strong> ES202: Introduction to Materials Science (IITGn) </strong> 
-                <p>In a group of 7, we conducted doubt clearing session for students (~150) and created series of short videos to explain interesting research areas in the field of Materials Science. 
-                </p>
-              </li>
+
+          <div class="hero-visual">
+            <div class="portrait-frame">
+              <div class="portrait-img-wrap">
+                <img src="./assets/media/profile-yasham.jpg" alt="Yasham Amar Mundada — Materials and Additive Manufacturing Engineer" width="320" height="344" />
+              </div>
+              <div class="portrait-telemetry">
+                <span>M.S. PSU • B.Tech IITGn</span>
+                <span class="telemetry-live">● MATERIALS // AM</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Animated Engineering KPI Strip -->
+        <div class="kpi-grid" aria-label="Key Engineering Impact Metrics">
+          <div class="kpi-card">
+            <div class="kpi-value" data-counter="10" data-suffix="+ TB">10<span class="kpi-unit">+ TB</span></div>
+            <div class="kpi-label">In-Situ Sensor Data</div>
+            <div class="kpi-sub">OT • MPM • Vision • LWIR</div>
+          </div>
+          <div class="kpi-card amber-top">
+            <div class="kpi-value" data-counter="95" data-suffix="%">95<span class="kpi-unit">%</span></div>
+            <div class="kpi-label">Dimensional Accuracy</div>
+            <div class="kpi-sub">Dental aligners within ±0.2 mm</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-value" data-counter="50" data-suffix="%">50<span class="kpi-unit">%</span></div>
+            <div class="kpi-label">Faster OQ/PQ Qualification</div>
+            <div class="kpi-sub">Statistical &amp; Smart Fusion CLC</div>
+          </div>
+          <div class="kpi-card amber-top">
+            <div class="kpi-value" data-counter="4" data-suffix="">4</div>
+            <div class="kpi-label">Peer-Reviewed Publications</div>
+            <div class="kpi-sub">Additive Mfg • IJHMT • SFF</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="canvas-hud" aria-hidden="true">
+        <span class="laser-dot"></span>
+        <span>LPBF SCAN SIM</span>
+        <span id="hud-layer">LAYER 0142</span>
+        <span id="hud-coords">X:120.0 Y:140.0 mm</span>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         EXPERIENCE TIMELINE (Interactive / Expandable with Media)
+         ==================================================================== -->
+    <section class="section bg-grid-pattern" id="experience">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">01 // Career Trajectory</div>
+            <h2 class="section-title">Engineering Experience</h2>
+            <p class="section-desc">
+              Click any role below to expand technical deliverables, quantified process gains, and high-resolution characterization media.
             </p>
           </div>
-      </div>
-    </div>
+          <button type="button" class="btn btn-ghost btn-sm" id="toggle-all-exp">Expand All</button>
+        </div>
 
-      <div class="col-lg-6 col-md-5 px-2" data-aos="zoom-in" data-aos-delay="100">
-        <div class="h3 mb-2"><strong>Interest</strong></div>
-        <div class="row">
-          <div class="col-lg-6 mb-2">
-            <div class="border border-3 rounded px-2 py-2 d-flex align-items-center">
-              <div class="badge bg-success me-2"><i class="fas fa-check"></i></div>
-              <div class="text-secondary fw-bold">Additive Manufacturing and DfAM</div>
-            </div>
-          </div>
-          <div class="col-lg-6 mb-2">
-            <div class="border border-3 rounded px-2 py-2 d-flex align-items-center">
-              <div class="badge bg-success me-2"><i class="fas fa-check"></i></div>
-              <div class="text-secondary fw-bold">Materials Science</div>
-            </div>
-          </div>
-          <div class="col-lg-6 mb-2">
-            <div class="border border-3 rounded px-2 py-2 d-flex align-items-center">
-              <div class="badge bg-success me-2"><i class="fas fa-check"></i></div>
-              <div class="text-secondary fw-bold">Data Analytics</div>
-            </div>
-          </div>
-          <div class="col-lg-6 mb-2">
-            <div class="border border-3 rounded px-2 py-2 d-flex align-items-center">
-              <div class="badge bg-success me-2"><i class="fas fa-check"></i></div>
-              <div class="text-secondary fw-bold">Modeling and Characterization</div>
-            </div>
-          </div>
-          <div class="col-lg-6 mb-2">
-            <div class="border border-3 rounded px-2 py-2 d-flex align-items-center">
-              <div class="badge bg-success me-2"><i class="fas fa-check"></i></div>
-              <div class="text-secondary fw-bold">In-situ Monitoring</div>
-            </div>
-          </div>
-          <div class="col-lg-6 mb-2">
-            <div class="border border-3 rounded px-2 py-2 d-flex align-items-center">
-              <div class="badge bg-success me-2"><i class="fas fa-check"></i></div>
-              <div class="text-secondary fw-bold">Quality Control/Quality Assurance</div>
-            </div>
+        <div class="timeline" id="experience-timeline"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         FILTERABLE PROJECTS GALLERY (Interactive Detail Modals)
+         ==================================================================== -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">02 // Technical Portfolio</div>
+            <h2 class="section-title">Featured Engineering Projects</h2>
+            <p class="section-desc">
+              Filter by additive manufacturing domain and click any card to inspect the full STAR case study, microscopy/CT figures, and hardware demo video.
+            </p>
           </div>
         </div>
+
+        <div class="filter-bar" id="project-filters" role="tablist" aria-label="Filter projects by category"></div>
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         TECHNICAL SKILLS MATRIX (Tabbed / Categorized)
+         ==================================================================== -->
+    <section class="section bg-grid-pattern" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">03 // Capabilities Matrix</div>
+            <h2 class="section-title">Technical Skills &amp; Instrumentation</h2>
+            <p class="section-desc">
+              Full-stack materials and AM engineering spanning metal LPBF &amp; volumetric 3D printing, non-destructive CT metrology, materials modeling, and Python automation.
+            </p>
+          </div>
+        </div>
+
+        <div class="skills-tabs" id="skills-tabs" role="tablist" aria-label="Technical skill categories"></div>
+        <div class="skills-grid" id="skills-grid"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         RESEARCH PUBLICATIONS
+         ==================================================================== -->
+    <section class="section section-alt" id="publications">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">04 // Peer-Reviewed Research</div>
+            <h2 class="section-title">Selected Publications</h2>
+            <p class="section-desc">
+              Peer-reviewed contributions in metal AM in-situ qualification, XCT defect-based fracture prediction, and LDED solidification microstructure control.
+            </p>
+          </div>
+          <a class="btn btn-secondary btn-sm" href="https://scholar.google.com/citations?hl=en&amp;user=_Ow4yBkAAAAJ&amp;view_op=list_works&amp;sortby=pubdate" target="_blank" rel="noopener noreferrer">
+            Google Scholar Profile
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+          </a>
+        </div>
+
+        <div class="pub-list" id="publications-list"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         EDUCATION & CONTACT CTA
+         ==================================================================== -->
+    <section class="section bg-grid-pattern" id="education">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">05 // Academic Foundation</div>
+            <h2 class="section-title">Education</h2>
+          </div>
+        </div>
+
+        <div class="edu-grid">
+          <article class="edu-card reveal">
+            <div class="edu-period">2022 – 2024 • University Park, PA</div>
+            <h3 class="edu-degree">M.S. Additive Manufacturing and Design</h3>
+            <div class="edu-school">Pennsylvania State University</div>
+            <div class="edu-meta">
+              <span class="metric-pill cyan">CGPA: 3.97 / 4.0</span>
+              <span class="metric-pill">Thesis: LPBF AlSi10Mg XCT &amp; Fracture</span>
+              <span class="metric-pill amber">GTA: ME201 Thermal Sciences</span>
+            </div>
+          </article>
+
+          <article class="edu-card reveal">
+            <div class="edu-period">2017 – 2021 • Gandhinagar, India</div>
+            <h3 class="edu-degree">B.Tech (Honours) Materials Science and Engineering</h3>
+            <div class="edu-school">Indian Institute of Technology Gandhinagar (IITGn)</div>
+            <div class="edu-meta">
+              <span class="metric-pill cyan">CPI: 8.54 / 10.0</span>
+              <span class="metric-pill">AMPRG Research: LDED Al-Sc-Si</span>
+              <span class="metric-pill amber">2 IJHMT Journal Papers</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         BEYOND ENGINEERING — HOBBIES & ARTWORK
+         ==================================================================== -->
+    <section class="section section-alt" id="hobbies">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">06 // Outside the Lab</div>
+            <h2 class="section-title">Hobbies &amp; Art</h2>
+            <p class="section-desc">
+              When I’m not looking at CT scans or melt pools, I love painting, sketching, experimenting in the kitchen, and exploring museums and new places. Click any piece to view full-size.
+            </p>
+          </div>
+        </div>
+
+        <div class="hobbies-grid" id="hobbies-grid"></div>
+
+        <!-- Contact CTA -->
+        <div class="contact-banner reveal" id="contact">
+          <div>
+            <div class="section-kicker" style="margin-bottom: 8px;">Let’s Connect</div>
+            <h3>Want to talk Additive Manufacturing, Materials, or Art?</h3>
+            <p>
+              Always happy to connect on metal LPBF qualification, volumetric 3D printing, X-ray CT metrology, or new engineering challenges.
+            </p>
+          </div>
+          <div class="hero-cta-row">
+            <a class="btn btn-primary" href="mailto:yasham30.mundada@gmail.com">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="22,6 12,13 2,6"/></svg>
+              yasham30.mundada@gmail.com
+            </a>
+            <a class="btn btn-secondary" href="https://www.linkedin.com/in/yasham-mundada" target="_blank" rel="noopener noreferrer">
+              LinkedIn
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       FOOTER
+       ====================================================================== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        &copy; <span id="footer-year">2026</span> <strong>Yasham Amar Mundada</strong> — Materials &amp; Additive Manufacturing Engineer.
+      </div>
+      <div class="footer-links mono">
+        <a href="./assets/Mundada_Yasham_Resume.pdf" target="_blank" rel="noopener noreferrer">Resume PDF</a>
+        <a href="https://www.linkedin.com/in/yasham-mundada" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://scholar.google.com/citations?hl=en&amp;user=_Ow4yBkAAAAJ&amp;view_op=list_works&amp;sortby=pubdate" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+        <a href="mailto:yasham30.mundada@gmail.com">Email</a>
+        <a href="#top">Top ↑</a>
       </div>
     </div>
-    
-<div class="section bg-light py-2 py-lg-3 px-2 px-lg-3" id="projects">
-  <div class="container-narrow">
-    <div class="text-center mb-5">
-      <h2 class="marker marker-center">Research</h2>
-    </div>
-    <div class="row py-3">   
-      <!-- change col-md-6 to 4 of I want 3 columns-->
-      	  <div class="col-md-6 mb-3" data-aos="fade-up" data-aos-delay="300">
-        <div class="bg-white border rounded-circle d-inline-block p-2"><img class="p-2" src="images/I1.png" width="144" height="144" alt="ui-ux"/></div>
-        <div class="bg-white border rounded p-3 mt-n4">
-          <div class="h5 mt-3">Questek (Internship): Computational Materials Design </div><a class="btn btn-link" href="Intern-Questek.html">Learn More<i class="fas fa-arrow-right ms-1"></i></a>
+  </footer>
+
+  <!-- ======================================================================
+       PROJECT STAR DETAIL MODAL
+       ====================================================================== -->
+  <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <div class="project-org" id="modal-org"></div>
+          <h2 class="section-title" id="modal-title" style="font-size: 1.5rem;"></h2>
         </div>
+        <button type="button" class="modal-close" id="modal-close" aria-label="Close Project Modal">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
       </div>
-	  <div class="col-md-6 mb-3" data-aos="fade-up" data-aos-delay="300">
-        <div class="bg-white border rounded-circle d-inline-block p-2"><img class="p-2" src="images/I2.png" width="144" height="144" alt="ui-ux"/></div>
-        <div class="bg-white border rounded p-3 mt-n4">
-          <div class="h5 mt-3">EOS-NA (Internship): Quality Assurance/Quality Control in LPBF using In-situ Monitoring</div><a class="btn btn-link" href="Intern-EOS.html">Learn More<i class="fas fa-arrow-right ms-1"></i></a>
-        </div>
-      </div>
-	  <div class="col-md-6 mb-3" data-aos="fade-up" data-aos-delay="300">
-        <div class="bg-white border rounded-circle d-inline-block p-2"><img class="p-2" src="images/P4_DP.png" width="144" height="144" alt="ui-ux"/></div>
-        <div class="bg-white border rounded p-3 mt-n4">
-          <div class="h5 mt-3">Exploration of Pore Dynamics for Mechanical Property Prediction (Thesis)</div><a class="btn btn-link" href="Project4.html">Learn More<i class="fas fa-arrow-right ms-1"></i></a>
-        </div>
-      </div>
-	  <div class="col-md-6 mb-3" data-aos="fade-up" data-aos-delay="300">
-        <div class="bg-white border rounded-circle d-inline-block p-2"><img class="p-2" src="images/P3_DP.png" width="144" height="144" alt="ui-ux"/></div>
-        <div class="bg-white border rounded p-3 mt-n4">
-          <div class="h5 mt-3">Direct Ink Writing (DIW) of smart ceramics and high throughput computational modeling for parameter selection</div><a class="btn btn-link" href="Project3.html">Learn More<i class="fas fa-arrow-right ms-1"></i></a>
-        </div>
-      </div>
-	  <div class="col-md-6 mb-3" data-aos="fade-up" data-aos-delay="100"> 
-        <div class="bg-white border rounded-circle d-inline-block p-2"><img class="p-2" src="images/MSM.png" width="144" height="144"/></div>
-        <div class="bg-white border rounded p-3 mt-n4">
-          <div class="h5 mt-3">Microstructure Process Map for Laser Directed Energy Deposition of Al-0.5Sc-0.5Si alloy</div>
-          <a class="btn btn-link" href="Project1.html">Learn More<i class="fas fa-arrow-right ms-1"></i></a>
-        </div>
-      </div>
-      <div class="col-md-6 mb-3" data-aos="fade-up" data-aos-delay="300">
-        <div class="bg-white border rounded-circle d-inline-block p-2"><img class="p-2" src="images/P5_DP.jpg" width="144" height="144" alt="ui-ux"/></div>
-        <div class="bg-white border rounded p-3 mt-n4">
-          <div class="h5 mt-3">Pixt Sticks Container Drop Challenge</div><a class="btn btn-link" href="Project5.html">Learn More<i class="fas fa-arrow-right ms-1"></i></a>
-        </div>
-      </div>
-      <!-- <div class="col-md-4 text-center mb-3" data-aos="fade-up" data-aos-delay="300"> -->
-	<div class="col-md-6 mb-3" data-aos="fade-up" data-aos-delay="200">
-        <div class="bg-white border rounded-circle d-inline-block p-2"><img class="p-2" src="images/P2_DP.png" width="144" height="144" alt="graphic design"/></div>
-        <div class="bg-white border rounded p-3 mt-n4">
-          <div class="h5 mt-3">Heat Transfer and Fluid Flow model for Multilayer Multimaterial Laser-Directed Energy Deposition (LDED)</div><a class="btn btn-link" href="Project2.html">Learn More<i class="fas fa-arrow-right ms-1"></i></a>
-        </div>
-      </div>   
+      <div class="modal-body" id="modal-body"></div>
     </div>
   </div>
-</div>
 
-<div class="section bg-light py-2 py-lg-3 px-2 px-lg-3" id="projects">
-  <div class="container-narrow">
-    <div class="text-center mb-5">
-      <h2 class="marker marker-center">Course Project Collage</h2>
-    </div>
-    <img class="col-lg-12" width="100%" height="100%" src="images/Collage_1.png" style="margin: 5px 5px 5px 5px;" alt="collage_1"/>
-    <img class="col-lg-12" width="100%" height="100%" src="images/Collage_2.png" style="margin: 5px 5px 5px 5px;" alt="collage_2"/>
-    <img class="col-lg-12" width="100%" height="100%" src="images/Collage_3.png" style="margin: 5px 5px 5px 5px;" alt="collage_3"/>
-    <img class="col-lg-12" width="90%" height="90%" src="images/Collage_4.png" style="margin: 5px 5px 5px 5px;" alt="collage_4"/>
-</div>
-
-<div class="section bg-light py-2 py-lg-3 px-2 px-lg-3" id="hobbies">
-  <div class="container-narrow">
-    <div class="text-center mb-5">
-      <h2 class="marker marker-center">Hobbies</h2>
-    </div>
-    <img class="col-lg-12" width="30" height="750" src="images/hobbies.png" style="margin: 5px 5px 5px 5px;" alt="collage_5"/>
-</div>
-
-<div class="section py-2 py-lg-3 px-2 px-lg-2" id="contact">
-    <div class="text-center mb-5">
-      <h2 class="marker marker-center">Contact</h2>
-    </div>
-        <div class="mt-3 px-2">
-          <div class="row"> 
-            <div class="col-sm-12 text-center">
-              <div class="pb-1"><strong>Email: </strong><a href="mailto: yasham30.mundada@gmail.com">yasham30.mundada@gmail.com</a></div>
-              <a class="fab fa-linkedin" style='font-size:36px' href="https://www.linkedin.com/in/yasham-mundada"></a>
-              <a class="fab fa-google" style='font-size:36px; padding-left:25px' href="https://scholar.google.com/citations?hl=en&user=_Ow4yBkAAAAJ&view_op=list_works&sortby=pubdate"></a>
-            </div> 
-          </div>
-        </div>
+  <!-- ======================================================================
+       HIGH-RESOLUTION IMAGE LIGHTBOX MODAL
+       ====================================================================== -->
+  <div class="lightbox-backdrop" id="lightbox" role="dialog" aria-modal="true" aria-label="High Resolution Media Viewer" aria-hidden="true">
+    <div class="lightbox-topbar">
+      <span class="lightbox-counter" id="lightbox-counter">1 / 1</span>
+      <div class="lightbox-controls">
+        <button type="button" class="btn btn-ghost btn-sm" id="lightbox-zoom" title="Toggle 1.5x Zoom">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+          Toggle Zoom
+        </button>
+        <button type="button" class="modal-close" id="lightbox-close" aria-label="Close Lightbox">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
       </div>
     </div>
-</div>
 
-<footer class="py-2 px-2 bg-light" id="footer">
-  <div class="container">
-    <div class="row"> 
-      <div class="col-lg-4 col-md-12 mb-1">
-        <div class="mb-3">
-        <!--  <div class="h4">Yasham Amar Mundada</div> -->
-        <div class="text-small text-muted">
-          <div class="mb-1">&copy; Copyright <strong>2025</strong> by Yasham Amar Mundada. All rights reserved.</div>
-      </div>
+    <div class="lightbox-stage">
+      <button type="button" class="lightbox-nav prev" id="lightbox-prev" aria-label="Previous image">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="15 18 9 12 15 6"/></svg>
+      </button>
+      <img class="lightbox-img" id="lightbox-img" src="" alt="" />
+      <button type="button" class="lightbox-nav next" id="lightbox-next" aria-label="Next image">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="9 18 15 12 9 6"/></svg>
+      </button>
     </div>
+
+    <div class="lightbox-caption" id="lightbox-caption"></div>
   </div>
-</footer></div>
-    </div>
-    <div id="scrolltop"><a class="btn btn-secondary" href="#top"><span class="icon"><i class="fas fa-angle-up fa-x"></i></span></a></div>
-    <script src="./scripts/imagesloaded.pkgd.min.js?ver=1.2.0"></script>
-    <script src="./scripts/masonry.pkgd.min.js?ver=1.2.0"></script>
-    <script src="./scripts/BigPicture.min.js?ver=1.2.0"></script>
-    <script src="./scripts/purecounter.min.js?ver=1.2.0"></script>
-    <script src="./scripts/bootstrap.bundle.min.js?ver=1.2.0"></script>
-    <script src="./scripts/aos.min.js?ver=1.2.0"></script>
-    <script src="./scripts/main.js?ver=1.2.0"></script>
-  </body>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./assets/js/data.js"></script>
+  <script src="./assets/js/canvas-lpbf.js"></script>
+  <script src="./assets/js/app.js"></script>
+</body>
 </html>
